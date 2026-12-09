@@ -222,4 +222,4 @@ class ForumVisibilityContentNode:
     @cached_property
     def topics_count(self):
         """ Returns the number of topics associated with the current node and its descendants. """
-        return self.obj.direct_topics_count + sum(n.topics_count for n in self.children)
+        return self.obj.direct_posts_count + sum(n.topics_count for n in self.children)
